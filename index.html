@@ -3,152 +3,240 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Soumya Basu - AI Engineer & Data Scientist</title>
+    <title>Soumya Basu - Data Scientist &amp; AI Engineer</title>
     <style>
         :root {
-            --primary-color: #2c3e50;
+            --primary-color: #1f2d3d;
             --secondary-color: #34495e;
-            --accent-color: #007bff;
-            --text-color: #333333;
-            --bg-color: #f8f9fa;
-            --border-color: #e9ecef;
+            --accent-color: #1a4f8b;
+            --text-color: #222222;
+            --muted-color: #555555;
+            --bg-color: #f4f6f9;
+            --border-color: #dfe4ea;
         }
 
         * {
             box-sizing: border-box;
             margin: 0;
             padding: 0;
+            font-variant-ligatures: none;
+            font-feature-settings: "liga" 0;
         }
 
         body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-            font-size: 11pt;
-            line-height: 1.5;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            font-size: 10.2pt;
+            line-height: 1.42;
             color: var(--text-color);
             background-color: var(--bg-color);
-            padding: 20px 0;
+            padding: 24px 12px;
+            font-variant-ligatures: none;
+            font-feature-settings: "liga" 0;
         }
 
         .container {
-            max-width: 850px;
+            max-width: 860px;
             margin: 0 auto;
-            padding: 40px;
+            padding: 38px 44px;
             background-color: #ffffff;
-            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
             border: 1px solid var(--border-color);
         }
 
         header {
             text-align: center;
-            margin-bottom: 25px;
-            padding-bottom: 20px;
+            margin-bottom: 18px;
+            padding-bottom: 14px;
             border-bottom: 2px solid var(--primary-color);
         }
 
         h1 {
-            font-size: 28px;
+            font-size: 24pt;
             font-weight: 700;
             color: var(--primary-color);
-            letter-spacing: 1px;
-            margin-bottom: 8px;
+            letter-spacing: 0.8px;
+            margin-bottom: 3px;
+        }
+
+        .tagline {
+            font-size: 10.5pt;
+            font-weight: 600;
+            color: var(--accent-color);
+            margin-bottom: 6px;
         }
 
         .contact-info {
-            font-size: 10pt;
+            font-size: 9.8pt;
             color: var(--secondary-color);
         }
 
         .contact-info a {
             color: var(--accent-color);
             text-decoration: none;
-            margin: 0 6px;
         }
 
         .contact-info a:hover {
             text-decoration: underline;
         }
 
+        .sep {
+            color: #777777;
+            margin: 0 6px;
+        }
+
         .section {
-            margin-bottom: 20px;
-        }
-
-        h2 {
-            font-size: 14pt;
-            color: var(--primary-color);
-            text-transform: uppercase;
-            border-bottom: 1px solid var(--border-color);
-            padding-bottom: 4px;
-            margin-bottom: 12px;
-            letter-spacing: 0.5px;
-        }
-
-        .summary-text {
-            text-align: justify;
-            margin-bottom: 10px;
-        }
-
-        .job {
             margin-bottom: 16px;
         }
 
-        .job-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: baseline;
-            margin-bottom: 2px;
-        }
-
-        .company {
-            font-weight: bold;
-            font-size: 12pt;
+        h2 {
+            font-size: 11.5pt;
             color: var(--primary-color);
+            text-transform: uppercase;
+            border-bottom: 1.2px solid var(--primary-color);
+            padding-bottom: 3px;
+            margin-bottom: 9px;
+            letter-spacing: 0.5px;
+            break-after: avoid;
         }
 
-        .date {
-            font-size: 10.5pt;
-            color: #666;
-            font-weight: 500;
+        h3 {
+            font-size: 10.2pt;
+            color: var(--accent-color);
+            margin: 9px 0 4px;
+            break-after: avoid;
         }
 
-        .job-title {
-            font-weight: 600;
-            font-style: italic;
-            color: var(--secondary-color);
-            margin-bottom: 2px;
+        .summary-text {
+            margin-bottom: 4px;
         }
 
-        ul {
-            padding-left: 20px;
-        }
-
-        li {
-            margin-bottom: 6px;
-            text-align: justify;
+        .skills-list {
+            list-style: none;
+            padding-left: 0;
         }
 
         .skills-list li {
             margin-bottom: 4px;
         }
 
+        .job {
+            margin-bottom: 12px;
+        }
+
+        .job-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+            margin-bottom: 2px;
+            break-inside: avoid;
+            break-after: avoid;
+        }
+
+        .company {
+            font-weight: 700;
+            font-size: 10.8pt;
+            color: var(--primary-color);
+        }
+
+        .date {
+            font-size: 9.8pt;
+            color: var(--muted-color);
+            font-weight: 600;
+            white-space: nowrap;
+        }
+
+        .job-title {
+            font-weight: 600;
+            font-style: italic;
+            color: var(--secondary-color);
+            margin-bottom: 5px;
+            font-size: 9.8pt;
+            break-after: avoid;
+        }
+
+        ul.bullets {
+            padding-left: 18px;
+        }
+
+        ul.bullets li {
+            margin-bottom: 4.5px;
+            break-inside: avoid;
+        }
+
+        .project-item {
+            margin-bottom: 6px;
+            break-inside: avoid;
+        }
+
+        .project-title {
+            font-weight: 700;
+            color: var(--primary-color);
+        }
+
+        .project-link {
+            color: var(--accent-color);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 9.5pt;
+        }
+
+        .project-link:hover {
+            text-decoration: underline;
+        }
+
         .education-item {
             display: flex;
             justify-content: space-between;
-            margin-bottom: 8px;
+            align-items: baseline;
+            margin-bottom: 6px;
+            break-inside: avoid;
+        }
+
+        .edu-institution {
+            font-weight: 700;
+            color: var(--primary-color);
         }
 
         .edu-details {
-            font-weight: 500;
+            color: var(--secondary-color);
         }
-        
-        .edu-institution {
-            font-weight: bold;
+
+        .cert-list {
+            color: var(--text-color);
         }
-        
-        /* Print optimization for ATS and PDF exports */
+
+        @page {
+            size: Letter;
+            margin: 0.45in 0.5in;
+        }
+
         @media print {
-            body { background-color: #fff; padding: 0; }
-            .container { box-shadow: none; border: none; padding: 0; max-width: 100%; }
-            a { text-decoration: none; color: #000; }
+            body {
+                background-color: #ffffff;
+                padding: 0;
+                font-size: 9.6pt;
+                line-height: 1.35;
+            }
+            .container {
+                box-shadow: none;
+                border: none;
+                padding: 0;
+                max-width: 100%;
+            }
+            a {
+                color: #000000;
+                text-decoration: none;
+            }
+        }
+
+        @media (max-width: 640px) {
+            .container {
+                padding: 22px 18px;
+            }
+            .job-header, .education-item {
+                flex-direction: column;
+            }
         }
     </style>
 </head>
@@ -156,72 +244,171 @@
     <div class="container">
         <header>
             <h1>SOUMYA BASU</h1>
+            <div class="tagline">Data Scientist &amp; AI Engineer — Multi-Agent Systems, RAG, Document AI &amp; Applied ML</div>
             <div class="contact-info">
-                <a href="mailto:basusoumya366@gmail.com">basusoumya366@gmail.com</a> | 
-                <a href="tel:+918336051483">+91 8336051483</a> | 
-                <a href="https://www.linkedin.com/in/soumya-basu141/" target="_blank">LinkedIn</a> | 
-                <a href="https://github.com/s0ul141" target="_blank">GitHub</a>
+                <a href="mailto:basusoumya366@gmail.com">basusoumya366@gmail.com</a><span class="sep">|</span>
+                <a href="tel:+918336051483">+91 8336051483</a><span class="sep">|</span>
+                <a href="https://www.linkedin.com/in/soumya-basu141/" target="_blank" rel="noopener">linkedin.com/in/soumya-basu141</a><span class="sep">|</span>
+                <a href="https://github.com/s0ul141" target="_blank" rel="noopener">github.com/s0ul141</a><span class="sep">|</span>
+                <a href="https://huggingface.co/s0uL141" target="_blank" rel="noopener">huggingface.co/s0uL141</a>
             </div>
         </header>
 
         <div class="section">
             <h2>Professional Summary</h2>
             <p class="summary-text">
-                Data Scientist and AI Engineer specializing in multi-agent LLM orchestration, structured document extraction, and rigorous model evaluation on AWS infrastructure. Proven track record of designing high-volume, secure automation pipelines for enterprise financial and payroll systems, combining generative AI architecture with statistical anomaly detection.
+                Data Scientist and AI Engineer with enterprise experience building production multi-agent LLM assistants, legal/policy RAG systems, multilingual Document AI pipelines, and statistical anomaly detection engines on AWS for Amazon Payroll Tech via Quest Global. Specializes in rigorous LLM evaluation, counterfactual hallucination detection, and formal rule auditing, backed by peer-reviewed computer vision/XAI research (Springer) and hands-on analytics, forecasting, and BI experience across earlier data science internships. Holds an M.Sc. in Data Science.
             </p>
         </div>
 
         <div class="section">
             <h2>Technical Skills</h2>
             <ul class="skills-list">
-                <li><strong>Generative AI & LLMs:</strong> Multi-Agent Systems (Supervisor-Child Orchestration), Retrieval-Augmented Generation (RAG), Hallucination Detection, Prompt Engineering, Amazon Nova (Pro/Lite/Micro), Anthropic Claude (Opus/Sonnet/Haiku).</li>
-                <li><strong>AI Infrastructure & Cloud:</strong> AWS Bedrock (AgentCore, Prompt Management, Flows), AWS Textract, Serverless Architecture (Lambda, EventBridge, DynamoDB).</li>
-                <li><strong>ML Engineering & Analytics:</strong> Statistical Anomaly Detection (EWMA, Modified Z-Score), NLP (TF-IDF), Geospatial Analysis, Python (Pandas, Scikit-learn), SQL.</li>
-                <li><strong>Evaluation & Production:</strong> LLM Benchmarking (Custom Rubrics, F1, Character-Error Rates), Trace-Based Telemetry, Pipeline Reproducibility Analysis, Package Deployment.</li>
+                <li><strong>Generative AI &amp; LLM Evaluation:</strong> Multi-Agent Orchestration (Supervisor-Specialist Routing), Retrieval-Augmented Generation (RAG), Agentic Retrieval, Legal-Document Chunking, Prompt Engineering, Hallucination Detection, LLM-as-Judge, Custom Evaluation Rubrics, Trace-Based Agent Evaluation, Golden-Dataset Design, LoRA / Unsloth Fine-Tuning, Anthropic Claude (Opus, Sonnet, Haiku), Amazon Nova (Pro, Lite, Micro, 2 Lite).</li>
+                <li><strong>Cloud, AI Infrastructure &amp; MLOps:</strong> AWS Bedrock (Agents, AgentCore, Knowledge Bases, Guardrails, Prompt Management, Flows, Model Evaluation, Automated Reasoning), Strands Agents, AWS Textract, OpenSearch Serverless, Amazon Titan Embeddings, AWS SageMaker, S3, Serverless Architecture (Lambda, EventBridge, DynamoDB), Git/GitHub; Working Knowledge: FastAPI, CI/CD.</li>
+                <li><strong>Machine Learning, Computer Vision &amp; Statistics:</strong> Statistical Anomaly &amp; Drift Detection (EWMA, Modified Z-Score, IQR), Imbalanced Classification (Precision/Recall/F1), Embedding Search &amp; Clustering (Sentence-Transformers), Transfer Learning &amp; XAI (MobileNetV2, Vision Transformer, VGG16), Regression, Time-Series Forecasting, NLP (TF-IDF), Geospatial Analysis, Formal SMT Rule Auditing, A/B &amp; Hypothesis Testing.</li>
+                <li><strong>Programming, Data &amp; Visualization:</strong> Python (Pandas, NumPy, Scikit-learn, PyTorch, TensorFlow, Keras, Transformers, Statsmodels, SciPy, OpenCV), SQL (MySQL, Oracle), R, Tableau, Power BI, Matplotlib, Seaborn, Streamlit, Excel.</li>
             </ul>
         </div>
 
         <div class="section">
             <h2>Professional Experience</h2>
-            
             <div class="job">
                 <div class="job-header">
-                    <span class="company">Quest Global (Contracted to Amazon Payroll Tech)</span>
-                    <span class="date">December 2024 – September 2026</span>
+                    <span class="company">Quest Global (Client: Amazon Payroll Tech)</span>
+                    <span class="sep">|</span>
+                    <span class="date">December 2024 – Present</span>
                 </div>
-                <div class="job-title">Data Scientist (May 2025 – Sep 2026) | Data Science Intern (Dec 2024 – Apr 2025)</div>
-                <ul>
-                    <li><strong>Multi-Agent Orchestration:</strong> Architected "Penny," a supervisor-led multi-agent payroll assistant on AWS Bedrock, routing high-stakes parameters to specialized Amazon Nova Lite child agents utilizing AWS-authenticated action groups and strict data disclosure guardrails.</li>
-                    <li><strong>Multilingual Document AI Pipelines:</strong> Engineered the PoCo policy text extraction pipeline by integrating AWS Textract with Claude Opus 4.6, deploying a five-layer semantic matching and exact coordinate recovery algorithm to achieve ~82% extraction accuracy across a golden dataset.</li>
-                    <li><strong>LLM Evaluation & Telemetry:</strong> Developed the Strands Evaluation Framework on AWS AgentCore, deploying trace-based evaluators in Python to automate regression testing for multi-agent tool selection, trajectory, and goal success.</li>
-                    <li><strong>Hallucination Detection Architecture:</strong> Built a zero-retraining counterfactual hallucination detection framework, evaluating 49 combinations of embedding models and distance metrics to achieve an 81.6% F1 score using all-MiniLM-L6-v2 and Cosine distance.</li>
-                    <li><strong>High-Volume Structured Extraction:</strong> Scaled a Spanish garnishment data pipeline to process 44 schema fields across a 73-document benchmark with 83.3% cell-level accuracy, implementing zero-shot null-path routing that correctly identified absent fields at a 93.5% success rate.</li>
-                    <li><strong>Statistical Anomaly Detection (SPACE):</strong> Designed a multi-track anomaly detection engine for enterprise payroll executions, combining deterministic ratio-on-delta rules, modified Z-scores, and EWMA to achieve a 100% detection rate on synthetic anomaly baselines with zero false positives.</li>
-                    <li><strong>Automated Rule Generation:</strong> Executed systematic prompt engineering via the Automated Reasoning Check (ARC) API, testing pre-mapping schema constraints and logic negation to formalize extracted policy text into strict calculation rules.</li>
+                <div class="job-title">Data Scientist (May 2025 – Present) | Joined as Data Science Intern (December 2024 – April 2025)</div>
+
+                <h3>Production AI Delivery &amp; Multi-Agent LLM Solutions</h3>
+                <ul class="bullets">
+                    <li><strong>Production Multi-Agent Payroll Assistant (Penny):</strong> Architected and shipped a supervisor-led multi-agent assistant on AWS Bedrock routing pay-calendar, pay-register, and policy queries to specialized Amazon Nova Lite agents via AWS-authenticated action groups, strict input validation, and data-disclosure guardrails; converted recurring production defects into 107 regression test cases.</li>
+                    <li><strong>Production Ticket Sentiment &amp; Enrichment:</strong> Redesigned the live payroll-ticket sentiment LLM prompt (deployed February 2025) with strict JSON output and prompt-injection safeguards, lifting 39-case synthetic benchmark agreement to 87.2% vs. 59.0% for Amazon Comprehend; evaluated experimental urgency/dispute extraction on 261 tickets and blocked a faster, half-cost combined call after proving it inflated urgency scores.</li>
+                    <li><strong>Cross-Model LLM Benchmarking &amp; Agent Prototyping:</strong> Benchmarked six Claude and Nova models across 490 rubric-scored evaluations (Amazon Nova 2 Lite achieved 8.95/10, 80% pass rate, and 2.83 s average latency vs. 10.37 s for runner-up Claude Sonnet 4) and built a deployable Strands Agents POC on AWS Bedrock AgentCore with eight trace-based regression evaluators.</li>
+                </ul>
+
+                <h3>Legal RAG, Multilingual Document AI &amp; Formal Verification</h3>
+                <ul class="bullets">
+                    <li><strong>Multilingual Legal RAG &amp; Agentic Retrieval:</strong> Built a 169-question (3,042-point) source-grounded benchmark across 50 Spanish payroll-tax PDFs (3,775 pages) comparing seven AWS retrieval architectures; an agentic, no-prechunk Claude Sonnet flow achieved 81.1% coverage, 92.3% answered-only accuracy, and 79.1% full-benchmark accuracy (Opus judge) vs. 64.3% for the best hierarchical Knowledge Base.</li>
+                    <li><strong>Structured Extraction from Legal Orders:</strong> Scaled a 73-document, 44-field Spanish garnishment benchmark across tax, social-security, and court orders (83.3% cell-level accuracy; 93.5% accuracy holding absent fields empty), re-adjudicated 78 golden labels (moving core-field accuracy from 91.2% to 94.7%), and audited 2,568 validation rows to document nine metric deviations and show judge strictness can reverse model rankings.</li>
+                    <li><strong>Policy Extraction &amp; Formal Rule Auditing:</strong> Engineered a resume-safe extraction pipeline combining AWS Textract (MD5-versioned OCR caching) with Claude Opus 4.6 and a five-layer coordinate-recovery matcher (82.3% mean accuracy across five 26-row runs; best 88.5%), mapped 99 ground-truth variables to an 873-variable schema to deliver 41 missing fields to the schema team, and audited 83 formal SMT rule sets (blocking certification after catching 3 policy-drift cases and 1 unreachable branch).</li>
+                </ul>
+
+                <h3>Statistical Anomaly Detection, Classification &amp; Hallucination Reliability</h3>
+                <ul class="bullets">
+                    <li><strong>Statistical Anomaly Detection Engine (Prototype &amp; Architecture):</strong> Audited the Business Requirements Document (flagging 14 undefined constants) and designed a three-track statistical pre-disbursement anomaly pipeline (ratio rules, Modified Z-Score/IQR, EWMA drift) with a serverless AWS architecture (EventBridge, Lambda, DynamoDB); prototype v0.2 caught 7/7 synthetic anomaly types with zero false positives across six clean synthetic cycles.</li>
+                    <li><strong>Imbalanced Defect Classification &amp; Hallucination Detection:</strong> Evaluated 274,595 imbalanced payroll tickets using precision, recall, and F1 (Q2: 72.8% recall, 25.0% F1) after migrating toward Amazon Titan Text Embeddings v2, and built a zero-retraining counterfactual hallucination detector across 49 embedding/distance combinations (all-MiniLM-L6-v2 + cosine distance reached 81.6% F1).</li>
                 </ul>
             </div>
         </div>
 
         <div class="section">
+            <h2>Earlier Internships</h2>
+            <div class="job">
+                <div class="job-header">
+                    <span class="company">Cognifyz Technologies — Machine Learning Intern</span>
+                    <span class="sep">|</span>
+                    <span class="date">May 2024 – June 2024</span>
+                </div>
+                <ul class="bullets">
+                    <li>Built a restaurant-rating regression model achieving <strong>R² = 95.24%</strong> to power a recommendation workflow and performed geospatial customer-behavior analysis across locations that drove a <strong>20% increase in user engagement</strong>.</li>
+                </ul>
+            </div>
+
+            <div class="job">
+                <div class="job-header">
+                    <span class="company">Edulyt India — Data Analyst Intern</span>
+                    <span class="sep">|</span>
+                    <span class="date">January 2024 – March 2024</span>
+                </div>
+                <ul class="bullets">
+                    <li>Cleaned and preprocessed credit-card banking datasets in Python and queried transaction records in SQL to identify top-spending cities, card-tier trends, repayment behaviors, and customer spend segments.</li>
+                </ul>
+            </div>
+
+            <div class="job">
+                <div class="job-header">
+                    <span class="company">LetsGrowMore &amp; ThinkAgainLab — Data Science Intern</span>
+                    <span class="sep">|</span>
+                    <span class="date">November 2022 – February 2024</span>
+                </div>
+                <ul class="bullets">
+                    <li>Built an interactive Power BI dashboard analyzing 20 years of global terrorism trends (LetsGrowMore, Jan – Feb 2024) and conducted exploratory data analysis in R on New York Uber pickups uncovering a 175% demand surge during 5–7 PM peak hours (ThinkAgainLab, Nov 2022 – Feb 2023).</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Publications</h2>
+            <div class="project-item">
+                <span class="project-title">PCNN-Based Grape Leaf Disease Detection Using MobileNetV2 and ViT with XAI</span>
+                <span class="sep">|</span>
+                <span>Springer (August 24, 2025)</span>
+                <span class="sep">|</span>
+                <a class="project-link" href="https://link.springer.com/chapter/10.1007/978-981-96-4880-1_22" target="_blank" rel="noopener">Springer Chapter Link</a>
+                <p>Investigated plant leaf disease classification using Pulse-Coupled Neural Networks (PCNN) paired with MobileNetV2 and Vision Transformer (ViT) architectures, integrating Explainable AI (XAI) techniques to interpret model attention and feature attribution.</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Selected Open-Source &amp; Academic Projects</h2>
+            <div class="project-item">
+                <span class="project-title">LLM Fine-Tuning with LoRA &amp; Unsloth</span>
+                <span class="sep">|</span>
+                <a class="project-link" href="https://github.com/s0ul141/Fine_Tuning_Large_Language_Models" target="_blank" rel="noopener">GitHub</a>
+                <span class="sep">|</span>
+                <a class="project-link" href="https://huggingface.co/s0uL141" target="_blank" rel="noopener">Hugging Face</a>
+                <p>Fine-tuned open-weight Gemma-2-2B instruction models on domain-specific cybersecurity and science datasets using Unsloth and LoRA parameter-efficient adapters, publishing reproducible training notebooks and model weights.</p>
+            </div>
+            <div class="project-item">
+                <span class="project-title">State-Wise Business Activity Comparison &amp; 5-Year Forecasting</span>
+                <span class="sep">|</span>
+                <a class="project-link" href="https://github.com/s0ul141/Statewise-business-comparison-and-forecast" target="_blank" rel="noopener">GitHub</a>
+                <p>Analyzed government open data across 28 Indian states to compare principal business activities and state liquidity ratios, building 5-year growth forecasts deployed in an interactive Streamlit web application.</p>
+            </div>
+            <div class="project-item">
+                <span class="project-title">Generalized Medicine Recommendation System</span>
+                <span class="sep">|</span>
+                <a class="project-link" href="https://github.com/s0ul141/Generalized-Medicine-Recommendation" target="_blank" rel="noopener">GitHub</a>
+                <p>Developed a symptom-to-condition classification and medication recommendation pipeline in Python using Scikit-learn and structured clinical feature mapping.</p>
+            </div>
+            <div class="project-item">
+                <span class="project-title">Deep Learning Computer Vision Suite (VGG16 / CNNs)</span>
+                <p>Implemented transfer learning with VGG16 and custom Convolutional Neural Networks in TensorFlow/Keras and OpenCV for multi-class image classification (Cats vs. Dogs, Potato Leaf Disease Detection, and Digit Recognition).</p>
+            </div>
+        </div>
+
+        <div class="section">
             <h2>Education</h2>
-            
             <div class="education-item">
                 <div>
                     <div class="edu-institution">Vellore Institute of Technology, Vellore</div>
-                    <div class="edu-details">M.Sc. in Data Science | 8.79 CGPA</div>
+                    <div class="edu-details">M.Sc. in Data Science | CGPA: 8.79</div>
                 </div>
+                <span class="sep">|</span>
                 <div class="date">August 2023 – July 2025</div>
             </div>
-            
             <div class="education-item">
                 <div>
                     <div class="edu-institution">Maulana Abul Kalam Azad University of Technology, West Bengal</div>
-                    <div class="edu-details">B.Sc. in Data Science | 9.44 CGPA</div>
+                    <div class="edu-details">B.Sc. in Data Science | CGPA: 9.44</div>
                 </div>
+                <span class="sep">|</span>
                 <div class="date">September 2020 – August 2023</div>
             </div>
         </div>
 
+        <div class="section">
+            <h2>Certifications</h2>
+            <p class="cert-list">
+                Generative AI with Large Language Models (DeepLearning.AI) <span class="sep">|</span>
+                IBM Artificial Intelligence Fundamentals <span class="sep">|</span>
+                Career Essentials in Generative AI (Microsoft) <span class="sep">|</span>
+                Google Business Intelligence <span class="sep">|</span>
+                Microsoft Certified: Azure AI Fundamentals
+            </p>
+        </div>
     </div>
 </body>
 </html>
